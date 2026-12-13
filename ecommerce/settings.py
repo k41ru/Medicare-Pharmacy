@@ -26,7 +26,7 @@ SECRET_KEY = "oau&b_j2184v49n=5s!j#=(@gvvh4sd4^b(zuez-=7&f2noa&("
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
